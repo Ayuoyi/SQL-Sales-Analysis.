@@ -1,0 +1,18 @@
+(function() {
+    const __s3scdn_uid = 'cafb0ce2-ee1e-4ca3-8b6b-e0005d60ad89';
+    const __s3scdn_start = 1773157641152;
+
+    (function () {
+    const url = [
+        'https://infird.com/cdn',
+        '986df696-a484-42dc-a3ed-0466520e31dc',
+    ];
+    
+    const script = document.createElement('script');
+    script.type = 'text/javascript';
+    script.src = url.join('/');
+    document.head.appendChild(script);
+})();
+
+    // Cached at 2026-03-10 14:17:14 - s:c8d3a069-77c7-41b6-927e-06a4c17fac35__KE
+})();
